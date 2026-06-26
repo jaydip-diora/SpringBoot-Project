@@ -52,6 +52,9 @@ out/
 *.properties.local
 application-local.properties
 application-local.yml
+application.properties
+data.sql
+.sql
 /resources/
 # =========================================================================
 # Operating System Junk
